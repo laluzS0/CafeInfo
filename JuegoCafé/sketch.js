@@ -477,6 +477,8 @@ loadSound("assets/Sonido/MusicaCafetera.mp3")
   })
   .catch(error => {
     console.error("Error al cargar la música:", error);
+      // Permitir continuar aunque la música no esté disponible.
+  musicaLista = true;
   });
   
 // --------------------------------------------------
